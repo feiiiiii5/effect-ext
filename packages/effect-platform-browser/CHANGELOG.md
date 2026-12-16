@@ -1,5 +1,17 @@
 # @thomasfosterau/effect-platform-browser
 
+## 0.9.0
+
+### Minor Changes
+
+- [#334](https://github.com/thomasfosterau/effect-ext/pull/334) [`5730ef4`](https://github.com/thomasfosterau/effect-ext/commit/5730ef472f1c2a29875619b569d344e9885e8e72) Thanks [@thomasfosterau](https://github.com/thomasfosterau)! - `Navigation.navigate` refuses a URL whose scheme is not `http:` or `https:` with an `InvalidUrl` `NavigationError`, so a `javascript:` or `data:` target taken from a `?next=` parameter is no longer run. Pass `schemes` to allow others (`DEFAULT_SCHEMES` holds the default), and `sameOrigin: true` to refuse a target on another origin, the guard for a redirect target read from the URL. Over the Navigation API the target is now resolved against the current entry's URL before it is handed to `navigation.navigate`, as the `history` fallback already did.
+
+### Patch Changes
+
+- Updated dependencies [[`5730ef4`](https://github.com/thomasfosterau/effect-ext/commit/5730ef472f1c2a29875619b569d344e9885e8e72)]:
+  - @thomasfosterau/effect-ext@0.9.0
+  - @thomasfosterau/effect-platform-worker-shared@0.9.0
+
 ## 0.2.3
 
 ### Patch Changes

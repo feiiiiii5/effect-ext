@@ -1,5 +1,12 @@
 # @thomasfosterau/effect-ai-voyage
 
+## 0.9.0
+
+### Patch Changes
+
+- Updated dependencies [[`5730ef4`](https://github.com/thomasfosterau/effect-ext/commit/5730ef472f1c2a29875619b569d344e9885e8e72)]:
+  - @thomasfosterau/effect-ext@0.9.0
+
 ## 0.6.3
 
 ### Patch Changes

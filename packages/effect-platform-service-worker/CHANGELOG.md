@@ -1,5 +1,12 @@
 # @thomasfosterau/effect-platform-service-worker
 
+## 0.9.0
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @thomasfosterau/effect-platform-worker-shared@0.9.0
+
 ## 0.2.1
 
 ### Patch Changes
