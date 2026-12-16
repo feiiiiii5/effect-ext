@@ -4,6 +4,14 @@
 
 This package was published as `@thomasfosterau/effect-ai-gateway` until 0.5.1 and renamed before its first release under this name (0.1.0). The entries below are that package's.
 
+## 0.9.0
+
+### Patch Changes
+
+- [#334](https://github.com/thomasfosterau/effect-ext/pull/334) [`5730ef4`](https://github.com/thomasfosterau/effect-ext/commit/5730ef472f1c2a29875619b569d344e9885e8e72) Thanks [@thomasfosterau](https://github.com/thomasfosterau)! - The ElevenLabs `xi-api-key` header and the AI Gateway's `cf-aig-authorization` header are added to `Headers.CurrentRedactedNames` around each of the client's requests, so a request span that records headers (`HttpClient.TracerHeaderFilter`) shows them as `<redacted>` instead of the key. `ElevenLabsClient.apiKeyHeader` and `Url.cfAigAuthorizationHeaderName` name the headers, for an application to add at its root, and `Url.redactGatewayToken` applies the same redaction to a client of your own.
+- Updated dependencies [[`5730ef4`](https://github.com/thomasfosterau/effect-ext/commit/5730ef472f1c2a29875619b569d344e9885e8e72)]:
+  - @thomasfosterau/effect-ext@0.9.0
+
 ## 0.3.3
 
 ### Patch Changes

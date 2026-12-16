@@ -1,5 +1,9 @@
 # @thomasfosterau/effect-asyncapi-generator
 
+## 0.9.0
+
+No changes in this release.
+
 ## 0.1.0
 
 ### Minor Changes
